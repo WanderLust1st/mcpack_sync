@@ -341,3 +341,10 @@ models:
     material: BAMBOO_SIGN
     cmd-floats: [47]
     tags: ["Новый год"]
+
+  micro_guy_xmas:
+    name: "Новогодний микрочелик — Праздничный"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [53]
+    tags: ["Новый год"]

@@ -338,6 +338,13 @@
           "type": "minecraft:model",
           "model": "minecraft:item/toys/new_year_micro_guy_yellow"
         }
+      },
+      {
+        "threshold": 53,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/toys/micro_guy_xmas"
+        }
       }
     ],
     "fallback": {
