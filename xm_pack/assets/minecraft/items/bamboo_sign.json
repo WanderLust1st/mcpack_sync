@@ -303,6 +303,13 @@
           "type": "minecraft:model",
           "model": "minecraft:item/toys/snowman_yellow"
         }
+      },
+      {
+        "threshold": 48,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/toys/mandarin_christmas_bauble_custom"
+        }
       }
     ],
     "fallback": {

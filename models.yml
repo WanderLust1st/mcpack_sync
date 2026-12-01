@@ -1,4 +1,11 @@
 models:
+  mandarin_christmas_bauble_custom:
+    name: "Мандариновый новогодний шарик — Мандарин"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [48]
+    tags: ["Новый год"]
+
   snowball_pile_blue:
     name: "Кучка снежков — Синие"
     category: "Новый год"
