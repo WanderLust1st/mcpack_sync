@@ -1,4 +1,11 @@
 models:
+  space_xwing_drone_yellow:
+    name: "Космический дрон Икс-крыл — Жёлтые"
+    category: "Sci-Fi и космос"
+    material: BAMBOO_SIGN
+    cmd-floats: [48]
+    tags: ["Sci-Fi и космос", "Аним."]
+
   xwing_starfighter_blue:
     name: "Истребитель X-Wing — Синие"
     category: "Sci-Fi и космос"
