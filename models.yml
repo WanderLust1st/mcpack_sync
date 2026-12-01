@@ -1,1 +1,336 @@
+models:
+  xwing_starfighter_blue:
+    name: "Истребитель X-Wing — Синие"
+    category: "Sci-Fi и космос"
+    material: BAMBOO_SIGN
+    cmd-floats: [44]
+    tags: ["Sci-Fi и космос"]
 
+  xwing_starfighter_green:
+    name: "Истребитель X-Wing — Зелёные"
+    category: "Sci-Fi и космос"
+    material: BAMBOO_SIGN
+    cmd-floats: [45]
+    tags: ["Sci-Fi и космос"]
+
+  xwing_starfighter_red:
+    name: "Истребитель X-Wing — Красные"
+    category: "Sci-Fi и космос"
+    material: BAMBOO_SIGN
+    cmd-floats: [46]
+    tags: ["Sci-Fi и космос"]
+
+  xwing_starfighter_yellow:
+    name: "Истребитель X-Wing — Жёлтые"
+    category: "Sci-Fi и космос"
+    material: BAMBOO_SIGN
+    cmd-floats: [47]
+    tags: ["Sci-Fi и космос"]
+
+  snowball_pile_blue:
+    name: "Кучка снежков — Синие"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [40]
+    tags: ["Новый год"]
+
+  snowball_pile_green:
+    name: "Кучка снежков — Зелёные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [41]
+    tags: ["Новый год"]
+
+  snowball_pile_red:
+    name: "Кучка снежков — Красные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [42]
+    tags: ["Новый год"]
+
+  snowball_pile_yellow:
+    name: "Кучка снежков — Жёлтые"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [43]
+    tags: ["Новый год"]
+
+  jingle_bells_ornament_blue:
+    name: "Новогодний колокольчик Джингл Белс — Синие"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [36]
+    tags: ["Новый год"]
+
+  jingle_bells_ornament_green:
+    name: "Новогодний колокольчик Джингл Белс — Зелёные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [37]
+    tags: ["Новый год"]
+
+  jingle_bells_ornament_red:
+    name: "Новогодний колокольчик Джингл Белс — Красные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [38]
+    tags: ["Новый год"]
+
+  jingle_bells_ornament_yellow:
+    name: "Новогодний колокольчик Джингл Белс — Жёлтые"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [39]
+    tags: ["Новый год"]
+
+  candy_cane_breeze_rod_z6ee:
+    name: "Карамельная трость (breeze_rod)"
+    category: "Новый год"
+    material: BREEZE_ROD
+    cmd-floats: []
+    tags: ["Новый год", "Прямая замена"]
+
+  gingerbread_man_blue:
+    name: "Пряничный человечек — Синие"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [1]
+    tags: ["Новый год", "Аним."]
+
+  gingerbread_man_green:
+    name: "Пряничный человечек — Зелёные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [2]
+    tags: ["Новый год", "Аним."]
+
+  gingerbread_man_red:
+    name: "Пряничный человечек — Красные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [3]
+    tags: ["Новый год", "Аним."]
+
+  gingerbread_man_yellow:
+    name: "Пряничный человечек — Жёлтые"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [4]
+    tags: ["Новый год", "Аним."]
+
+  gift_box_blue:
+    name: "Подарочная коробка с бантом — Синие"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [5]
+    tags: ["Новый год"]
+
+  gift_box_green:
+    name: "Подарочная коробка с бантом — Зелёные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [6]
+    tags: ["Новый год"]
+
+  gift_box_red:
+    name: "Подарочная коробка с бантом — Красные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [7]
+    tags: ["Новый год"]
+
+  gift_box_yellow:
+    name: "Подарочная коробка с бантом — Жёлтые"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [8]
+    tags: ["Новый год"]
+
+  nutcracker_red:
+    name: "Новогодний Щелкунчик — Красные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [9]
+    tags: ["Новый год"]
+
+  stocking_red:
+    name: "Рождественский носок с подарками — Красные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [10]
+    tags: ["Новый год"]
+
+  bear_blue:
+    name: "Новогодний плюшевый мишка — Синие"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [11]
+    tags: ["Новый год"]
+
+  bear_green:
+    name: "Новогодний плюшевый мишка — Зелёные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [12]
+    tags: ["Новый год"]
+
+  bear_red:
+    name: "Новогодний плюшевый мишка — Красные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [13]
+    tags: ["Новый год"]
+
+  bear_yellow:
+    name: "Новогодний плюшевый мишка — Жёлтые"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [14]
+    tags: ["Новый год"]
+
+  train_blue:
+    name: "Новогодний паровозик — Синие"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [15]
+    tags: ["Новый год"]
+
+  train_green:
+    name: "Новогодний паровозик — Зелёные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [16]
+    tags: ["Новый год"]
+
+  train_red:
+    name: "Новогодний паровозик — Красные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [17]
+    tags: ["Новый год"]
+
+  train_yellow:
+    name: "Новогодний паровозик — Жёлтые"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [18]
+    tags: ["Новый год"]
+
+  robot_blue:
+    name: "Заводной робот в колпаке — Синие"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [19]
+    tags: ["Новый год"]
+
+  robot_green:
+    name: "Заводной робот в колпаке — Зелёные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [20]
+    tags: ["Новый год"]
+
+  robot_red:
+    name: "Заводной робот в колпаке — Красные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [21]
+    tags: ["Новый год"]
+
+  robot_yellow:
+    name: "Заводной робот в колпаке — Жёлтые"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [22]
+    tags: ["Новый год"]
+
+  sled_blue:
+    name: "Новогодние сани — Синие"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [23]
+    tags: ["Новый год"]
+
+  sled_green:
+    name: "Новогодние сани — Зелёные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [24]
+    tags: ["Новый год"]
+
+  sled_red:
+    name: "Новогодние сани — Красные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [25]
+    tags: ["Новый год"]
+
+  sled_yellow:
+    name: "Новогодние сани — Жёлтые"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [26]
+    tags: ["Новый год"]
+
+  candy_cane:
+    name: "Карамельная трость — Красные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [27]
+    tags: ["Новый год"]
+
+  elf_hat_blue:
+    name: "Колпак эльфа с бубенцом — Синие"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [28]
+    tags: ["Новый год"]
+
+  elf_hat_green:
+    name: "Колпак эльфа с бубенцом — Зелёные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [29]
+    tags: ["Новый год"]
+
+  elf_hat_red:
+    name: "Колпак эльфа с бубенцом — Красные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [30]
+    tags: ["Новый год"]
+
+  elf_hat_yellow:
+    name: "Колпак эльфа с бубенцом — Жёлтые"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [31]
+    tags: ["Новый год"]
+
+  snowman_blue:
+    name: "Снеговик в цилиндре — Синие"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [32]
+    tags: ["Новый год"]
+
+  snowman_green:
+    name: "Снеговик в цилиндре — Зелёные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [33]
+    tags: ["Новый год"]
+
+  snowman_red:
+    name: "Снеговик в цилиндре — Красные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [34]
+    tags: ["Новый год"]
+
+  snowman_yellow:
+    name: "Снеговик в цилиндре — Жёлтые"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [35]
+    tags: ["Новый год"]
