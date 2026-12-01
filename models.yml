@@ -1,11 +1,4 @@
 models:
-  cosmic_x_wing_drone_custom:
-    name: "Космический истребитель X-Wing — Обсидиан"
-    category: "Sci-Fi и космос"
-    material: BAMBOO_SIGN
-    cmd-floats: [48]
-    tags: ["Sci-Fi и космос", "Аним."]
-
   snowball_pile_blue:
     name: "Кучка снежков — Синие"
     category: "Новый год"

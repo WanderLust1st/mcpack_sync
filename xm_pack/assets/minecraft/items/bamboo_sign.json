@@ -303,13 +303,6 @@
           "type": "minecraft:model",
           "model": "minecraft:item/toys/snowman_yellow"
         }
-      },
-      {
-        "threshold": 48,
-        "model": {
-          "type": "minecraft:model",
-          "model": "minecraft:item/toys/cosmic_x_wing_drone_custom"
-        }
       }
     ],
     "fallback": {
