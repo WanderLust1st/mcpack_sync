@@ -4,34 +4,6 @@
     "property": "minecraft:custom_model_data",
     "entries": [
       {
-        "threshold": 1,
-        "model": {
-          "type": "minecraft:model",
-          "model": "minecraft:item/toys/xwing_starfighter_blue"
-        }
-      },
-      {
-        "threshold": 2,
-        "model": {
-          "type": "minecraft:model",
-          "model": "minecraft:item/toys/xwing_starfighter_green"
-        }
-      },
-      {
-        "threshold": 3,
-        "model": {
-          "type": "minecraft:model",
-          "model": "minecraft:item/toys/xwing_starfighter_red"
-        }
-      },
-      {
-        "threshold": 4,
-        "model": {
-          "type": "minecraft:model",
-          "model": "minecraft:item/toys/xwing_starfighter_yellow"
-        }
-      },
-      {
         "threshold": 5,
         "model": {
           "type": "minecraft:model",

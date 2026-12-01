@@ -1,32 +1,4 @@
 models:
-  xwing_starfighter_blue:
-    name: "Истребитель X-Wing — Синие"
-    category: "Sci-Fi и космос"
-    material: BAMBOO_SIGN
-    cmd-floats: [1]
-    tags: ["Sci-Fi и космос"]
-
-  xwing_starfighter_green:
-    name: "Истребитель X-Wing — Зелёные"
-    category: "Sci-Fi и космос"
-    material: BAMBOO_SIGN
-    cmd-floats: [2]
-    tags: ["Sci-Fi и космос"]
-
-  xwing_starfighter_red:
-    name: "Истребитель X-Wing — Красные"
-    category: "Sci-Fi и космос"
-    material: BAMBOO_SIGN
-    cmd-floats: [3]
-    tags: ["Sci-Fi и космос"]
-
-  xwing_starfighter_yellow:
-    name: "Истребитель X-Wing — Жёлтые"
-    category: "Sci-Fi и космос"
-    material: BAMBOO_SIGN
-    cmd-floats: [4]
-    tags: ["Sci-Fi и космос"]
-
   snowball_pile_blue:
     name: "Кучка снежков — Синие"
     category: "Новый год"
