@@ -1,0 +1,1153 @@
+{
+  "credit": "Made in ToyForge 3D — Кучка снежков",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "0": "minecraft:item/toys/snowball_pile_red",
+    "particle": "minecraft:item/toys/snowball_pile_red"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        0.5,
+        14
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#0",
+          "uv": [
+            8,
+            0,
+            16,
+            4
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      },
+      "name": "snow_patch_base"
+    },
+    {
+      "name": "snow_patch_top",
+      "to": [
+        12.5,
+        1,
+        12.5
+      ],
+      "from": [
+        3.5,
+        0.5,
+        3.5
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#0"
+        },
+        "north": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "to": [
+        7,
+        5,
+        8
+      ],
+      "name": "snowball_1_bottom_left",
+      "from": [
+        3,
+        1,
+        4
+      ],
+      "faces": {
+        "up": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "west": {
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "texture": "#0",
+          "uv": [
+            8,
+            0,
+            16,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "faces": {
+        "south": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      },
+      "from": [
+        3.5,
+        5,
+        4.5
+      ],
+      "to": [
+        6.5,
+        5.5,
+        7.5
+      ],
+      "name": "snowball_1_cap"
+    },
+    {
+      "from": [
+        8.5,
+        1,
+        4.5
+      ],
+      "rotation": {
+        "origin": [
+          10.5,
+          3,
+          6.5
+        ],
+        "axis": "y",
+        "angle": 22.5
+      },
+      "name": "snowball_2_bottom_right",
+      "to": [
+        12.5,
+        5,
+        8.5
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#0"
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "down": {
+          "uv": [
+            8,
+            0,
+            16,
+            4
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "rotation": {
+        "angle": 22.5,
+        "axis": "y",
+        "origin": [
+          10.5,
+          3,
+          6.5
+        ]
+      },
+      "name": "snowball_2_cap",
+      "faces": {
+        "up": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      },
+      "to": [
+        12,
+        5.5,
+        8
+      ],
+      "from": [
+        9,
+        5,
+        5
+      ]
+    },
+    {
+      "rotation": {
+        "angle": -22.5,
+        "origin": [
+          7.5,
+          3,
+          10.5
+        ],
+        "axis": "y"
+      },
+      "from": [
+        5.5,
+        1,
+        8.5
+      ],
+      "name": "snowball_3_bottom_back",
+      "to": [
+        9.5,
+        5,
+        12.5
+      ],
+      "faces": {
+        "south": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "down": {
+          "texture": "#0",
+          "uv": [
+            8,
+            0,
+            16,
+            4
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "to": [
+        9,
+        5.5,
+        12
+      ],
+      "from": [
+        6,
+        5,
+        9
+      ],
+      "name": "snowball_3_cap",
+      "rotation": {
+        "axis": "y",
+        "origin": [
+          7.5,
+          3,
+          10.5
+        ],
+        "angle": -22.5
+      },
+      "faces": {
+        "south": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "up": {
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "name": "snowball_4_top_center",
+      "faces": {
+        "down": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "north": {
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      },
+      "from": [
+        5.75,
+        5,
+        5.75
+      ],
+      "to": [
+        9.75,
+        9,
+        9.75
+      ]
+    },
+    {
+      "faces": {
+        "up": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "north": {
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        },
+        "down": {
+          "texture": "#0",
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ]
+        }
+      },
+      "from": [
+        6.25,
+        9,
+        6.25
+      ],
+      "name": "snowball_4_cap",
+      "to": [
+        9.25,
+        9.5,
+        9.25
+      ]
+    },
+    {
+      "faces": {
+        "down": {
+          "uv": [
+            8,
+            0,
+            16,
+            4
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ],
+          "texture": "#0"
+        },
+        "north": {
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ],
+          "texture": "#0"
+        }
+      },
+      "from": [
+        6.5,
+        1,
+        2
+      ],
+      "name": "snowball_5_small_front",
+      "to": [
+        9,
+        3.5,
+        4.5
+      ]
+    },
+    {
+      "to": [
+        14,
+        3.5,
+        11
+      ],
+      "from": [
+        11.5,
+        1,
+        8.5
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "north": {
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "texture": "#0",
+          "uv": [
+            8,
+            0,
+            16,
+            4
+          ]
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            8,
+            12
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "texture": "#0",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ]
+        }
+      },
+      "name": "snowball_6_small_side"
+    },
+    {
+      "to": [
+        3.5,
+        1.2,
+        11.5
+      ],
+      "from": [
+        2.5,
+        0.5,
+        9.5
+      ],
+      "faces": {
+        "west": {
+          "texture": "#0",
+          "uv": [
+            8,
+            8,
+            16,
+            12
+          ]
+        },
+        "up": {
+          "texture": "#0",
+          "uv": [
+            8,
+            8,
+            16,
+            12
+          ]
+        },
+        "east": {
+          "texture": "#0",
+          "uv": [
+            8,
+            8,
+            16,
+            12
+          ]
+        },
+        "north": {
+          "uv": [
+            8,
+            8,
+            16,
+            12
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "texture": "#0",
+          "uv": [
+            8,
+            8,
+            16,
+            12
+          ]
+        },
+        "south": {
+          "uv": [
+            8,
+            8,
+            16,
+            12
+          ],
+          "texture": "#0"
+        }
+      },
+      "name": "pine_twig"
+    },
+    {
+      "name": "holly_berry_1",
+      "faces": {
+        "east": {
+          "uv": [
+            8,
+            4,
+            16,
+            8
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            8,
+            4,
+            16,
+            8
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            8,
+            4,
+            16,
+            8
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "texture": "#0",
+          "uv": [
+            8,
+            4,
+            16,
+            8
+          ]
+        },
+        "north": {
+          "texture": "#0",
+          "uv": [
+            8,
+            4,
+            16,
+            8
+          ]
+        },
+        "south": {
+          "uv": [
+            8,
+            4,
+            16,
+            8
+          ],
+          "texture": "#0"
+        }
+      },
+      "to": [
+        3.4,
+        1.9,
+        10.7
+      ],
+      "from": [
+        2.7,
+        1.2,
+        10
+      ]
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "translation": [
+        0,
+        3,
+        1.5
+      ],
+      "rotation": [
+        65,
+        180,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    },
+    "firstperson_lefthand": {
+      "translation": [
+        1,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ],
+      "rotation": [
+        0,
+        150,
+        0
+      ]
+    },
+    "firstperson_righthand": {
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ],
+      "translation": [
+        1,
+        2.5,
+        0
+      ],
+      "rotation": [
+        0,
+        150,
+        0
+      ]
+    },
+    "ground": {
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ]
+    },
+    "thirdperson_lefthand": {
+      "translation": [
+        0,
+        3,
+        1.5
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ],
+      "rotation": [
+        65,
+        180,
+        0
+      ]
+    },
+    "fixed": {
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    "gui": {
+      "rotation": [
+        25,
+        145,
+        0
+      ],
+      "translation": [
+        0,
+        0.35,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "head": {
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        13.5,
+        0
+      ]
+    }
+  }
+}
