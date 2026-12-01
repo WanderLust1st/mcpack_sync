@@ -355,3 +355,10 @@ models:
     material: BAMBOO_SIGN
     cmd-floats: [54]
     tags: ["Техника", "Анимированная"]
+
+  axolotl_sphere:
+    name: "Аквариум-сфера с аксолотлем"
+    category: "Декор"
+    material: BAMBOO_SIGN
+    cmd-floats: [55]
+    tags: ["Декор", "Анимированная"]
