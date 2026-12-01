@@ -348,3 +348,10 @@ models:
     material: BAMBOO_SIGN
     cmd-floats: [53]
     tags: ["Новый год"]
+
+xwing_mini:
+  name: "Мини-истребитель X-Wing"
+  category: "Техника"
+  material: BAMBOO_SIGN
+  cmd-floats: [54]
+  tags: ["Техника", "Анимированная"]

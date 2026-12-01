@@ -345,6 +345,13 @@
           "type": "minecraft:model",
           "model": "minecraft:item/toys/micro_guy_xmas"
         }
+      },
+      {
+        "threshold": 54,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/toys/xwing_mini"
+        }
       }
     ],
     "fallback": {
