@@ -1,4 +1,32 @@
 models:
+  sci_fi_starfighter_blue:
+    name: "Космический мини-истребитель — Синие"
+    category: "Sci-Fi и космос"
+    material: BAMBOO_SIGN
+    cmd-floats: [48]
+    tags: ["Sci-Fi и космос", "Аним."]
+
+  sci_fi_starfighter_green:
+    name: "Космический мини-истребитель — Зелёные"
+    category: "Sci-Fi и космос"
+    material: BAMBOO_SIGN
+    cmd-floats: [49]
+    tags: ["Sci-Fi и космос", "Аним."]
+
+  sci_fi_starfighter_red:
+    name: "Космический мини-истребитель — Красные"
+    category: "Sci-Fi и космос"
+    material: BAMBOO_SIGN
+    cmd-floats: [50]
+    tags: ["Sci-Fi и космос", "Аним."]
+
+  sci_fi_starfighter_yellow:
+    name: "Космический мини-истребитель — Жёлтые"
+    category: "Sci-Fi и космос"
+    material: BAMBOO_SIGN
+    cmd-floats: [51]
+    tags: ["Sci-Fi и космос", "Аним."]
+
   xwing_starfighter_blue:
     name: "Истребитель X-Wing — Синие"
     category: "Sci-Fi и космос"
