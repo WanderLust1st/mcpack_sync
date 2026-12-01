@@ -310,6 +310,34 @@
           "type": "minecraft:model",
           "model": "minecraft:item/toys/mandarin_christmas_bauble_custom"
         }
+      },
+      {
+        "threshold": 49,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/toys/new_year_micro_guy_blue"
+        }
+      },
+      {
+        "threshold": 50,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/toys/new_year_micro_guy_green"
+        }
+      },
+      {
+        "threshold": 51,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/toys/new_year_micro_guy_red"
+        }
+      },
+      {
+        "threshold": 52,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/toys/new_year_micro_guy_yellow"
+        }
       }
     ],
     "fallback": {

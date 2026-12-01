@@ -1,4 +1,32 @@
 models:
+  new_year_micro_guy_blue:
+    name: "Новогодний микрочелик — Синие"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [49]
+    tags: ["Новый год"]
+
+  new_year_micro_guy_green:
+    name: "Новогодний микрочелик — Зелёные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [50]
+    tags: ["Новый год"]
+
+  new_year_micro_guy_red:
+    name: "Новогодний микрочелик — Красные"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [51]
+    tags: ["Новый год"]
+
+  new_year_micro_guy_yellow:
+    name: "Новогодний микрочелик — Жёлтые"
+    category: "Новый год"
+    material: BAMBOO_SIGN
+    cmd-floats: [52]
+    tags: ["Новый год"]
+
   mandarin_christmas_bauble_custom:
     name: "Мандариновый новогодний шарик — Мандарин"
     category: "Новый год"
