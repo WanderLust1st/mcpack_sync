@@ -10,76 +10,36 @@
   },
   "elements": [
     {
+      "name": "fur_rim_main",
       "from": [
         2.2,
         0,
         2.2
       ],
-      "faces": {
-        "south": {
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ],
-          "texture": "#hat"
-        },
-        "up": {
-          "texture": "#hat",
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ]
-        },
-        "west": {
-          "texture": "#hat",
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ]
-        },
-        "north": {
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ],
-          "texture": "#hat"
-        },
-        "east": {
-          "texture": "#hat",
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ]
-        },
-        "down": {
-          "texture": "#hat",
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ]
-        }
-      },
       "to": [
         13.8,
         2.4,
         13.8
       ],
-      "name": "fur_rim_main"
-    },
-    {
       "faces": {
+        "east": {
+          "texture": "#hat",
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ]
+        },
+        "up": {
+          "texture": "#hat",
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ]
+        },
         "south": {
           "texture": "#hat",
           "uv": [
@@ -89,14 +49,14 @@
             7
           ]
         },
-        "east": {
-          "texture": "#hat",
+        "north": {
           "uv": [
             9,
             1,
             15,
             7
-          ]
+          ],
+          "texture": "#hat"
         },
         "down": {
           "texture": "#hat",
@@ -107,7 +67,20 @@
             7
           ]
         },
-        "north": {
+        "west": {
+          "texture": "#hat",
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "faces": {
+        "down": {
           "uv": [
             9,
             1,
@@ -126,6 +99,33 @@
           "texture": "#hat"
         },
         "up": {
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ],
+          "texture": "#hat"
+        },
+        "east": {
+          "texture": "#hat",
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ]
+        },
+        "south": {
+          "texture": "#hat",
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ]
+        },
+        "north": {
           "texture": "#hat",
           "uv": [
             9,
@@ -135,22 +135,26 @@
           ]
         }
       },
-      "from": [
-        2.6,
-        0.2,
-        1.85
-      ],
       "to": [
         13.4,
         2.2,
         2.3
       ],
-      "name": "fur_puff_front"
+      "name": "fur_puff_front",
+      "from": [
+        2.6,
+        0.2,
+        1.85
+      ]
     },
     {
-      "name": "fur_puff_back",
+      "to": [
+        13.4,
+        2.2,
+        14.15
+      ],
       "faces": {
-        "north": {
+        "east": {
           "texture": "#hat",
           "uv": [
             9,
@@ -159,32 +163,23 @@
             7
           ]
         },
-        "south": {
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ],
-          "texture": "#hat"
-        },
         "up": {
+          "texture": "#hat",
           "uv": [
             9,
             1,
             15,
             7
-          ],
-          "texture": "#hat"
+          ]
         },
-        "east": {
+        "west": {
+          "texture": "#hat",
           "uv": [
             9,
             1,
             15,
             7
-          ],
-          "texture": "#hat"
+          ]
         },
         "down": {
           "uv": [
@@ -195,7 +190,16 @@
           ],
           "texture": "#hat"
         },
-        "west": {
+        "north": {
+          "texture": "#hat",
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ]
+        },
+        "south": {
           "texture": "#hat",
           "uv": [
             9,
@@ -205,11 +209,7 @@
           ]
         }
       },
-      "to": [
-        13.4,
-        2.2,
-        14.15
-      ],
+      "name": "fur_puff_back",
       "from": [
         2.6,
         0.2,
@@ -217,104 +217,76 @@
       ]
     },
     {
-      "name": "fur_puff_left",
-      "to": [
-        2.3,
-        2.2,
-        13.4
-      ],
+      "faces": {
+        "east": {
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ],
+          "texture": "#hat"
+        },
+        "up": {
+          "texture": "#hat",
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ]
+        },
+        "down": {
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ],
+          "texture": "#hat"
+        },
+        "south": {
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ],
+          "texture": "#hat"
+        },
+        "north": {
+          "texture": "#hat",
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ]
+        },
+        "west": {
+          "texture": "#hat",
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ]
+        }
+      },
       "from": [
         1.85,
         0.2,
         2.6
       ],
-      "faces": {
-        "south": {
-          "texture": "#hat",
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ]
-        },
-        "west": {
-          "texture": "#hat",
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ]
-        },
-        "north": {
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ],
-          "texture": "#hat"
-        },
-        "down": {
-          "texture": "#hat",
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ]
-        },
-        "east": {
-          "texture": "#hat",
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ]
-        },
-        "up": {
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ],
-          "texture": "#hat"
-        }
-      }
-    },
-    {
+      "name": "fur_puff_left",
       "to": [
-        14.15,
+        2.3,
         2.2,
         13.4
-      ],
-      "from": [
-        13.7,
-        0.2,
-        2.6
-      ],
+      ]
+    },
+    {
       "faces": {
-        "down": {
-          "texture": "#hat",
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ]
-        },
-        "east": {
-          "texture": "#hat",
-          "uv": [
-            9,
-            1,
-            15,
-            7
-          ]
-        },
         "west": {
           "texture": "#hat",
           "uv": [
@@ -324,16 +296,34 @@
             7
           ]
         },
-        "south": {
-          "texture": "#hat",
+        "north": {
           "uv": [
             9,
             1,
             15,
             7
-          ]
+          ],
+          "texture": "#hat"
         },
-        "north": {
+        "south": {
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ],
+          "texture": "#hat"
+        },
+        "down": {
+          "uv": [
+            9,
+            1,
+            15,
+            7
+          ],
+          "texture": "#hat"
+        },
+        "east": {
           "texture": "#hat",
           "uv": [
             9,
@@ -352,7 +342,17 @@
           "texture": "#hat"
         }
       },
-      "name": "fur_puff_right"
+      "name": "fur_puff_right",
+      "from": [
+        13.7,
+        0.2,
+        2.6
+      ],
+      "to": [
+        14.15,
+        2.2,
+        13.4
+      ]
     },
     {
       "to": [
@@ -360,9 +360,26 @@
         3.2,
         13.3
       ],
-      "name": "festive_band",
       "faces": {
-        "up": {
+        "down": {
+          "texture": "#hat",
+          "uv": [
+            9,
+            9,
+            15,
+            15
+          ]
+        },
+        "south": {
+          "uv": [
+            9,
+            9,
+            15,
+            15
+          ],
+          "texture": "#hat"
+        },
+        "north": {
           "uv": [
             9,
             9,
@@ -380,7 +397,7 @@
           ],
           "texture": "#hat"
         },
-        "down": {
+        "up": {
           "uv": [
             9,
             9,
@@ -397,55 +414,24 @@
             15
           ],
           "texture": "#hat"
-        },
-        "south": {
-          "uv": [
-            9,
-            9,
-            15,
-            15
-          ],
-          "texture": "#hat"
-        },
-        "north": {
-          "texture": "#hat",
-          "uv": [
-            9,
-            9,
-            15,
-            15
-          ]
         }
       },
       "from": [
         2.7,
         2.4,
         2.7
-      ]
+      ],
+      "name": "festive_band"
     },
     {
       "name": "front_emblem",
-      "to": [
-        8.9,
-        3.4,
-        2.8
-      ],
       "from": [
         7.1,
         2.2,
         2.45
       ],
       "faces": {
-        "east": {
-          "uv": [
-            1,
-            9,
-            7,
-            15
-          ],
-          "texture": "#hat"
-        },
-        "down": {
+        "south": {
           "texture": "#hat",
           "uv": [
             1,
@@ -462,15 +448,6 @@
             15
           ],
           "texture": "#hat"
-        },
-        "south": {
-          "texture": "#hat",
-          "uv": [
-            1,
-            9,
-            7,
-            15
-          ]
         },
         "north": {
           "uv": [
@@ -489,12 +466,35 @@
             7,
             15
           ]
+        },
+        "down": {
+          "uv": [
+            1,
+            9,
+            7,
+            15
+          ],
+          "texture": "#hat"
+        },
+        "east": {
+          "uv": [
+            1,
+            9,
+            7,
+            15
+          ],
+          "texture": "#hat"
         }
-      }
+      },
+      "to": [
+        8.9,
+        3.4,
+        2.8
+      ]
     },
     {
       "faces": {
-        "up": {
+        "east": {
           "texture": "#hat",
           "uv": [
             1,
@@ -503,23 +503,23 @@
             7
           ]
         },
-        "north": {
-          "texture": "#hat",
+        "up": {
           "uv": [
             1,
             1,
             7,
             7
-          ]
+          ],
+          "texture": "#hat"
         },
         "west": {
-          "texture": "#hat",
           "uv": [
             1,
             1,
             7,
             7
-          ]
+          ],
+          "texture": "#hat"
         },
         "south": {
           "uv": [
@@ -530,7 +530,7 @@
           ],
           "texture": "#hat"
         },
-        "down": {
+        "north": {
           "texture": "#hat",
           "uv": [
             1,
@@ -539,7 +539,7 @@
             7
           ]
         },
-        "east": {
+        "down": {
           "texture": "#hat",
           "uv": [
             1,
@@ -549,12 +549,12 @@
           ]
         }
       },
-      "name": "cone_tier_1",
       "to": [
         13,
         5.4,
         13
       ],
+      "name": "cone_tier_1",
       "from": [
         3,
         3.2,
@@ -562,18 +562,27 @@
       ]
     },
     {
-      "to": [
-        12.2,
-        7.6,
-        12.4
-      ],
+      "name": "cone_tier_2",
       "from": [
         3.8,
         5.4,
         3.9
       ],
-      "name": "cone_tier_2",
+      "to": [
+        12.2,
+        7.6,
+        12.4
+      ],
       "faces": {
+        "east": {
+          "texture": "#hat",
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ]
+        },
         "north": {
           "texture": "#hat",
           "uv": [
@@ -592,7 +601,16 @@
             7
           ]
         },
-        "east": {
+        "up": {
+          "texture": "#hat",
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ]
+        },
+        "west": {
           "texture": "#hat",
           "uv": [
             1,
@@ -602,6 +620,30 @@
           ]
         },
         "down": {
+          "texture": "#hat",
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4.8,
+        7.6,
+        5
+      ],
+      "to": [
+        11.6,
+        9.7,
+        11.8
+      ],
+      "name": "cone_tier_3",
+      "faces": {
+        "east": {
           "texture": "#hat",
           "uv": [
             1,
@@ -620,6 +662,33 @@
           "texture": "#hat"
         },
         "up": {
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ],
+          "texture": "#hat"
+        },
+        "south": {
+          "texture": "#hat",
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ]
+        },
+        "north": {
+          "texture": "#hat",
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ]
+        },
+        "down": {
           "uv": [
             1,
             1,
@@ -632,7 +701,7 @@
     },
     {
       "faces": {
-        "south": {
+        "up": {
           "texture": "#hat",
           "uv": [
             1,
@@ -640,44 +709,8 @@
             7,
             7
           ]
-        },
-        "down": {
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ],
-          "texture": "#hat"
         },
         "east": {
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ],
-          "texture": "#hat"
-        },
-        "north": {
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ],
-          "texture": "#hat"
-        },
-        "west": {
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ],
-          "texture": "#hat"
-        },
-        "up": {
           "texture": "#hat",
           "uv": [
             1,
@@ -685,30 +718,6 @@
             7,
             7
           ]
-        }
-      },
-      "to": [
-        11.6,
-        9.7,
-        11.8
-      ],
-      "from": [
-        4.8,
-        7.6,
-        5
-      ],
-      "name": "cone_tier_3"
-    },
-    {
-      "faces": {
-        "up": {
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ],
-          "texture": "#hat"
         },
         "west": {
           "texture": "#hat",
@@ -728,23 +737,14 @@
             7
           ]
         },
-        "east": {
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ],
-          "texture": "#hat"
-        },
         "north": {
+          "texture": "#hat",
           "uv": [
             1,
             1,
             7,
             7
-          ],
-          "texture": "#hat"
+          ]
         },
         "south": {
           "texture": "#hat",
@@ -755,190 +755,195 @@
             7
           ]
         }
-      },
-      "from": [
-        6.2,
-        9.5,
-        6.4
-      ],
-      "rotation": {
-        "axis": "z",
-        "origin": [
-          8.8,
-          9.6,
-          8.9
-        ],
-        "angle": -22.5
       },
       "name": "cone_bend_1",
       "to": [
         11.4,
         11.3,
         11.4
+      ],
+      "rotation": {
+        "axis": "z",
+        "angle": -22.5,
+        "origin": [
+          8.8,
+          9.6,
+          8.9
+        ]
+      },
+      "from": [
+        6.2,
+        9.5,
+        6.4
       ]
     },
     {
-      "rotation": {
-        "origin": [
-          9.6,
-          10.4,
-          9.1
-        ],
-        "axis": "z",
-        "angle": -45
-      },
-      "faces": {
-        "south": {
-          "texture": "#hat",
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ]
-        },
-        "down": {
-          "texture": "#hat",
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ]
-        },
-        "east": {
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ],
-          "texture": "#hat"
-        },
-        "north": {
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ],
-          "texture": "#hat"
-        },
-        "west": {
-          "texture": "#hat",
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ]
-        },
-        "up": {
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ],
-          "texture": "#hat"
-        }
-      },
-      "to": [
-        12.4,
-        11.7,
-        11
-      ],
       "from": [
         8.4,
         10.2,
         7.2
       ],
-      "name": "cone_bend_2"
+      "to": [
+        12.4,
+        11.7,
+        11
+      ],
+      "rotation": {
+        "angle": -45,
+        "origin": [
+          9.6,
+          10.4,
+          9.1
+        ],
+        "axis": "z"
+      },
+      "name": "cone_bend_2",
+      "faces": {
+        "up": {
+          "texture": "#hat",
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ]
+        },
+        "east": {
+          "texture": "#hat",
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ]
+        },
+        "north": {
+          "texture": "#hat",
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ]
+        },
+        "south": {
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ],
+          "texture": "#hat"
+        },
+        "down": {
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ],
+          "texture": "#hat"
+        },
+        "west": {
+          "texture": "#hat",
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ]
+        }
+      }
     },
     {
+      "rotation": {
+        "origin": [
+          11.4,
+          9.8,
+          9.1
+        ],
+        "angle": -22.5,
+        "axis": "z"
+      },
       "from": [
         10.6,
         8.8,
         7.8
       ],
-      "name": "cone_tip",
-      "faces": {
-        "north": {
-          "texture": "#hat",
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ]
-        },
-        "south": {
-          "texture": "#hat",
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ]
-        },
-        "up": {
-          "texture": "#hat",
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ]
-        },
-        "west": {
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ],
-          "texture": "#hat"
-        },
-        "down": {
-          "texture": "#hat",
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ]
-        },
-        "east": {
-          "uv": [
-            1,
-            1,
-            7,
-            7
-          ],
-          "texture": "#hat"
-        }
-      },
       "to": [
         13,
         10.5,
         10.4
       ],
-      "rotation": {
-        "angle": -22.5,
-        "axis": "z",
-        "origin": [
-          11.4,
-          9.8,
-          9.1
-        ]
+      "name": "cone_tip",
+      "faces": {
+        "down": {
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ],
+          "texture": "#hat"
+        },
+        "up": {
+          "texture": "#hat",
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ]
+        },
+        "west": {
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ],
+          "texture": "#hat"
+        },
+        "east": {
+          "texture": "#hat",
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ]
+        },
+        "south": {
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ],
+          "texture": "#hat"
+        },
+        "north": {
+          "texture": "#hat",
+          "uv": [
+            1,
+            1,
+            7,
+            7
+          ]
+        }
       }
     },
     {
-      "name": "bell_ring",
       "to": [
         12.2,
         9,
         9.5
+      ],
+      "name": "bell_ring",
+      "from": [
+        11.4,
+        8.4,
+        8.7
       ],
       "faces": {
         "south": {
@@ -951,13 +956,13 @@
           "texture": "#hat"
         },
         "north": {
+          "texture": "#hat",
           "uv": [
             1,
             9,
             7,
             15
-          ],
-          "texture": "#hat"
+          ]
         },
         "east": {
           "texture": "#hat",
@@ -968,16 +973,16 @@
             15
           ]
         },
-        "down": {
+        "west": {
+          "texture": "#hat",
           "uv": [
             1,
             9,
             7,
             15
-          ],
-          "texture": "#hat"
+          ]
         },
-        "west": {
+        "down": {
           "texture": "#hat",
           "uv": [
             1,
@@ -995,44 +1000,16 @@
           ],
           "texture": "#hat"
         }
-      },
-      "from": [
-        11.4,
-        8.4,
-        8.7
-      ]
+      }
     },
     {
-      "from": [
-        11,
-        6.7,
-        8.3
-      ],
       "to": [
         12.6,
         8.4,
         9.9
       ],
       "faces": {
-        "north": {
-          "texture": "#hat",
-          "uv": [
-            1,
-            9,
-            7,
-            15
-          ]
-        },
-        "south": {
-          "texture": "#hat",
-          "uv": [
-            1,
-            9,
-            7,
-            15
-          ]
-        },
-        "west": {
+        "east": {
           "uv": [
             1,
             9,
@@ -1040,15 +1017,6 @@
             15
           ],
           "texture": "#hat"
-        },
-        "down": {
-          "texture": "#hat",
-          "uv": [
-            1,
-            9,
-            7,
-            15
-          ]
         },
         "up": {
           "texture": "#hat",
@@ -1059,7 +1027,34 @@
             15
           ]
         },
-        "east": {
+        "north": {
+          "texture": "#hat",
+          "uv": [
+            1,
+            9,
+            7,
+            15
+          ]
+        },
+        "south": {
+          "uv": [
+            1,
+            9,
+            7,
+            15
+          ],
+          "texture": "#hat"
+        },
+        "down": {
+          "uv": [
+            1,
+            9,
+            7,
+            15
+          ],
+          "texture": "#hat"
+        },
+        "west": {
           "uv": [
             1,
             9,
@@ -1069,16 +1064,28 @@
           "texture": "#hat"
         }
       },
+      "from": [
+        11,
+        6.7,
+        8.3
+      ],
       "name": "bell_body"
     }
   ],
   "display": {
-    "gui": {
+    "ground": {
       "scale": [
-        0.92,
-        0.92,
-        0.92
+        0.55,
+        0.55,
+        0.55
       ],
+      "translation": [
+        0,
+        3,
+        0
+      ]
+    },
+    "gui": {
       "rotation": [
         25,
         145,
@@ -1088,9 +1095,65 @@
         -0.5,
         1.5,
         0
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    "head": {
+      "translation": [
+        0,
+        14.3,
+        0
+      ],
+      "scale": [
+        1.22,
+        1.22,
+        1.22
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
       ]
     },
     "thirdperson_righthand": {
+      "rotation": [
+        45,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        1
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    },
+    "thirdperson_lefthand": {
       "translation": [
         0,
         2.5,
@@ -1108,49 +1171,20 @@
       ]
     },
     "firstperson_righthand": {
-      "scale": [
-        0.48,
-        0.48,
-        0.48
-      ],
-      "translation": [
-        0,
-        3,
-        0
-      ],
       "rotation": [
         0,
         135,
         0
-      ]
-    },
-    "ground": {
-      "scale": [
-        0.55,
-        0.55,
-        0.55
       ],
       "translation": [
         0,
         3,
         0
-      ]
-    },
-    "fixed": {
-      "rotation": [
-        0,
-        0,
-        0
-      ],
-      "translation": [
-        0,
-        2,
-        0
       ],
       "scale": [
-        0.8,
-        0.8,
-        0.8
+        0.48,
+        0.48,
+        0.48
       ]
     },
     "firstperson_lefthand": {
@@ -1167,40 +1201,6 @@
       "rotation": [
         0,
         135,
-        0
-      ]
-    },
-    "thirdperson_lefthand": {
-      "rotation": [
-        45,
-        45,
-        0
-      ],
-      "translation": [
-        0,
-        2.5,
-        1
-      ],
-      "scale": [
-        0.45,
-        0.45,
-        0.45
-      ]
-    },
-    "head": {
-      "scale": [
-        1.22,
-        1.22,
-        1.22
-      ],
-      "rotation": [
-        0,
-        0,
-        0
-      ],
-      "translation": [
-        0,
-        14.3,
         0
       ]
     }
